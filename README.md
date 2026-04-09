@@ -1,3 +1,5 @@
+🚀 Live AI Fitness Prediction System built using Machine Learning & Streamlit
+
 \# 💪 FitAI - AI-Based Fitness Prediction System
 
 
